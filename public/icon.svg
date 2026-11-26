@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#grad)" />
+  <!-- Building Silhouette -->
+  <path d="M128 416V160h160v256H128zm192 0V224h64v192h-64z" fill="#ffffff" fill-opacity="0.9" />
+  <!-- Windows -->
+  <rect x="160" y="192" width="32" height="32" rx="4" fill="#2563eb" />
+  <rect x="224" y="192" width="32" height="32" rx="4" fill="#2563eb" />
+  <rect x="160" y="256" width="32" height="32" rx="4" fill="#2563eb" />
+  <rect x="224" y="256" width="32" height="32" rx="4" fill="#2563eb" />
+  <rect x="160" y="320" width="32" height="32" rx="4" fill="#2563eb" />
+  <rect x="224" y="320" width="32" height="32" rx="4" fill="#2563eb" />
+  <!-- Door -->
+  <rect x="192" y="368" width="32" height="48" rx="4" fill="#1e293b" />
+</svg>
